@@ -1,0 +1,49 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+
+/* ページ共通 */
+.page {
+  display: none;
+  padding: 20px;
+  min-height: 100vh;
+}
+
+.active {
+  display: block;
+}
+
+/* ヘッダー */
+.header {
+  background: #bfe3ff;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+}
+
+/* ボタン */
+button {
+  padding: 10px 15px;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+  background: #333;
+  color: white;
+}
+
+/* ログイン */
+.login-box {
+  width: 300px;
+  margin: 100px auto;
+  text-align: center;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+input {
+  width: 90%;
+  margin: 10px 0;
+  padding: 8px;
+}

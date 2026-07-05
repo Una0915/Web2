@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>今出興業 社内システム</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HOME -->
+<div id="home" class="page active">
+  <div class="header">
+    <div>今出興業株式会社</div>
+    <div>HOME</div>
+  </div>
+
+  <h2>伊予絣の製造・販売</h2>
+  <p>メインページです。</p>
+
+  <button onclick="go('top')">次のページ</button>
+</div>
+
+<!-- TOP -->
+<div id="top" class="page">
+  <div class="header">
+    <div>今出興業株式会社</div>
+    <div>TOP</div>
+  </div>
+
+  <h2>お知らせ</h2>
+  <ul>
+    <li>新商品追加</li>
+    <li>営業時間変更</li>
+  </ul>
+
+  <button onclick="go('login')">社員ログインへ</button>
+</div>
+
+<!-- LOGIN -->
+<div id="login" class="page">
+  <div class="login-box">
+    <h3>社員ログイン</h3>
+
+    <input id="id" placeholder="ID">
+    <input id="pass" type="password" placeholder="社員ID">
+
+    <button onclick="login()">ログイン</button>
+
+    <p id="error"></p>
+  </div>
+</div>
+
+<!-- LOADING -->
+<div id="loading" class="page">
+  <h2>ログイン中...</h2>
+</div>
+
+<!-- DASHBOARD -->
+<div id="dashboard" class="page">
+  <div class="header">
+    <div>従業員社内共有ページ</div>
+    <button onclick="logout()">ログアウト</button>
+  </div>
+
+  <h2>社内ダッシュボード</h2>
+  <p>ここに社内情報を表示</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
